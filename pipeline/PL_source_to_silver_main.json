@@ -31,7 +31,7 @@
 				}
 			},
 			{
-				"name": "ForEach1",
+				"name": "ingest all tables",
 				"type": "ForEach",
 				"dependsOn": [
 					{
