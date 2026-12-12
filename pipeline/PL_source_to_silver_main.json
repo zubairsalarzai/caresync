@@ -44,7 +44,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"items": {
-						"value": "@activity('Read source table list').output",
+						"value": "@activity('Read source table list').output.firstRow",
 						"type": "Expression"
 					},
 					"activities": [
@@ -77,7 +77,8 @@
 		},
 		"variables": {
 			"test": {
-				"type": "String"
+				"type": "String",
+				"defaultValue": "neon_postgres"
 			}
 		},
 		"annotations": []
